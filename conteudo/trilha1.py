@@ -56,9 +56,9 @@ M('GestêÂ£o de IA: 2027, o ano de gerenciar agentes',
   ('Prompt: diagnêÂ³stico de gestêÂ£o de um agente',
    'Leia https://eventos.ARCKHê.pro/gestao-ia/ (êÂ¡rea GestêÂ£o de IA do ARCKHê). Use as 8 competêÂªncias da pêÂ¡gina (estratêÂ©gia, arquitetura do trabalho, delegaêÂ§êÂ£o, orquestraêÂ§êÂ£o, governanêÂ§a, economia, avaliaêÂ§êÂ£o, evoluêÂ§êÂ£o) para avaliar o agente abaixo.\n\nMeu processo: <descreva o processo e quem faz cada etapa hoje>\nO agente: <o que ele faz, com quais ferramentas, quem aprova>\n\nEntregue: 1) uma tabela competêÂªncia | como estêÂ¡ hoje | o que falta; 2) a lista do que o agente faz sozinho, confirma e jamais executa; 3) trêÂªs indicadores para medir o agente (use a lista de indicadores da pêÂ¡gina); 4) qual mêÂ³dulo da FormaêÂ§êÂ£o GestêÂ£o de IA 2027 eu deveria estudar primeiro e por quêÂª. NêÂ£o invente dados do meu processo: onde faltar informaêÂ§êÂ£o, pergunte.'),
   [('êÂrea GestêÂ£o de IA','https://eventos.ARCKHê.pro/gestao-ia/'),
-   ('Curso GestêÂ£o de IA','https://linnoff88-dev.github.io/
-   ('Gestoria (guia)','https://linnoff88-dev.github.io/
-   ('LOOP-R (curso)','https://linnoff88-dev.github.io/
+   ('Curso GestêÂ£o de IA','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('Gestoria (guia)','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('LOOP-R (curso)','https://linnoff88-dev.github.io/arckhe-areas-eventos/
   'gestao-ia')
 
 FIGURES[(0,2)] = dict(kind='timeline',
@@ -119,13 +119,13 @@ M('AGI-ready: seu trabalho vira comandar agentes',
      'Cada projeto êÂ© um pedaêÂ§o da arquitetura funcionando de verdade: o ARCKHêCCBOT mostra a matriz de confianêÂ§a em cêÂ³digo, o WebMCP Readiness mostra o lado "tools" visto do site. Ver o exemplo pronto acelera a primeira delegaêÂ§êÂ£o.',
      'Comece por Os Super-Agentes Chegaram; cursos abertos em portuguêÂªs; projetos com cêÂ³digo e guia; ARCKHê AI, ARCKHê.VIP, ARCKHê.PRO.',
      'Um gestor sem experiêÂªncia em programaêÂ§êÂ£o faz primeiro Os Super-Agentes Chegaram, escreve a carta de delegaêÂ§êÂ£o com as seis perguntas e sêÂ³ depois abre o Kit do Arquiteto de Agentes para transformar o agente numa especificaêÂ§êÂ£o de uma pêÂ¡gina.',
-     'Abra https://linnoff88-dev.github.io/ e faêÂ§a a primeira aula de Os Super-Agentes Chegaram.')],
+     'Abra https://linnoff88-dev.github.io/arckhe-areas-eventos/ e faêÂ§a a primeira aula de Os Super-Agentes Chegaram.')],
   ('Prompt: transformar um pedido em delegaêÂ§êÂ£o',
    'Leia https://eventos.ARCKHê.pro/agi-ready/ (êÂ¡rea AGI-ready do ARCKHê), em especial a arquitetura (intenêÂ§êÂ£o, objetivo, prompt, skill, contexto, ferramentas, memêÂ³ria, permissêÂµes e evals) e as seis dicas.\n\nMeu pedido de hoje, do jeito que eu escrevo: <cole aqui seu prompt passo a passo>\nMinha êÂ¡rea e o que jêÂ¡ existe: <empresa, clientes, ferramentas disponêÂ­veis>\n\nReescreva como delegaêÂ§êÂ£o, com cinco peêÂ§as: objetivo, o que importa, o que nêÂ£o pode acontecer, recursos disponêÂ­veis e como vou julgar o resultado. Depois: 1) aponte quais partes sêÂ£o sempre iguais e deveriam virar um Skill; 2) monte a matriz de confianêÂ§a (decide sozinho | propêÂµe e eu aprovo | nunca toca); 3) diga qual degrau da arquitetura estêÂ¡ faltando. PeêÂ§a um plano antes de qualquer aêÂ§êÂ£o e nêÂ£o invente informaêÂ§êÂµes da minha empresa.'),
   [('êÂrea AGI-ready','https://eventos.ARCKHê.pro/agi-ready/'),
-   ('Os Super-Agentes Chegaram','https://linnoff88-dev.github.io/
-   ('Super-Agentes na prêÂ¡tica','https://linnoff88-dev.github.io/
-   ('Kit do Arquiteto de Agentes','https://linnoff88-dev.github.io/
+   ('Os Super-Agentes Chegaram','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('Super-Agentes na prêÂ¡tica','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('Kit do Arquiteto de Agentes','https://linnoff88-dev.github.io/arckhe-areas-eventos/
   'agi-ready')
 
 FIGURES[(1,3)] = dict(kind='timeline',
@@ -186,13 +186,13 @@ M('IA Cultivada: agente nêÂ£o se programa, se cultiva',
      'Com os arquivos prontos, vocêÂª nêÂ£o comeêÂ§a do zero nem depende de lembrar o que combinou com a IA. A pêÂ¡gina resume o ponto de partida: escolha um jardim, uma funêÂ§êÂ£o e trêÂªs regras; o resto êÂ© ciclo.',
      'Ficha do agente; contexto; exemplos anotados; diêÂ¡rio de falhas; scorecard; kits; gerador; diagnêÂ³stico; /cultivar e /revisao-semanal.',
      'Uma dona de pequena loja faz o diagnêÂ³stico de oito perguntas, descobre que seu ponto fraco êÂ© avaliaêÂ§êÂ£o e baixa o kit empresa. Preenche a ficha pelo gerador, direto no navegador, sem que nada saia do computador.',
-     'FaêÂ§a o diagnêÂ³stico em https://linnoff88-dev.github.io/ e anote qual kit ele recomenda para vocêÂª.')],
+     'FaêÂ§a o diagnêÂ³stico em https://linnoff88-dev.github.io/arckhe-areas-eventos/ e anote qual kit ele recomenda para vocêÂª.')],
   ('Prompt: montar o jardim de um agente',
    'Leia https://eventos.ARCKHê.pro/ia-cultivada/ (êÂ¡rea IA Cultivada do ARCKHê): os oito elementos, o ciclo, os trêÂªs nêÂ­veis de autonomia e os cinco arquivos do kit.\n\nMeu jardim: <vida pessoal, Jarvis ou negêÂ³cio>\nA funêÂ§êÂ£o do agente: <uma êÂºnica responsabilidade>\nO que jêÂ¡ existe: <ferramentas, documentos, exemplos que eu tenho>\n\nMonte os cinco arquivos em texto: 1) ficha do agente (funêÂ§êÂ£o, resultado esperado, dono humano, faz sozinho, pede confirmaêÂ§êÂ£o, nunca faz, versêÂ£o v1.0 e data); 2) contexto de uma pêÂ¡gina; 3) modelo de exemplos anotados (bom, ruim, exceêÂ§êÂ£o aprovada, com o porquêÂª); 4) cabeêÂ§alho do diêÂ¡rio de falhas (data | o que quebrou | menor correêÂ§êÂ£o | instruêÂ§êÂ£o ou infra); 5) scorecard semanal. Comece no nêÂ­vel 1 (propêÂµe, eu executo). Onde faltar informaêÂ§êÂ£o, deixe <preencher> em vez de inventar.'),
   [('êÂrea IA Cultivada','https://eventos.ARCKHê.pro/ia-cultivada/'),
-   ('Curso IA Cultivada','https://linnoff88-dev.github.io/
-   ('Kits','https://linnoff88-dev.github.io/
-   ('DiagnêÂ³stico','https://linnoff88-dev.github.io/
+   ('Curso IA Cultivada','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('Kits','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('DiagnêÂ³stico','https://linnoff88-dev.github.io/arckhe-areas-eventos/
   'ia-cultivada')
 
 FIGURES[(2,2)] = dict(kind='grid',

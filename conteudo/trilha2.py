@@ -56,8 +56,8 @@ M('Claude ê¢â â Codex: separe o cêÂ©rebro do modelo',
   ('Prompt: auditoria somente leitura do seu projeto',
    'MODE: audit\nLeia https://eventos.ARCKHê.pro/claude-codex/ para entender o mêÂ©todo Auditar ê¢â â Adaptar ê¢â â Provar ê¢â â Handoff.\nDepois, sem alterar nenhum arquivo, faêÂ§a um inventêÂ¡rio deste projeto: <caminho da pasta do seu projeto>.\n1. Liste instruêÂ§êÂµes (CLAUDE.md, AGENTS.md), skills, comandos, hooks e MCP que vocêÂª encontrar.\n2. Classifique cada skill como reutilizêÂ¡vel, adaptador, nativo ou nêÂ£o resolvido.\n3. Separe o CLAUDE.md em linhas portêÂ¡teis (vêÂ£o para o AGENTS.md) e resêÂ­duo especêÂ­fico do Claude.\n4. Diga quais das cinco perguntas de continuidade (objetivo e critêÂ©rio de pronto, uma regra com arquivo de origem, êÂºltima decisêÂ£o, prêÂ³xima aêÂ§êÂ£o, conflitos) os arquivos atuais jêÂ¡ respondem.\nDevolva sêÂ³ o relatêÂ³rio e um plano. NêÂ£o implemente nada.'),
   [('êÂrea Claude ê¢â â Codex','https://eventos.ARCKHê.pro/claude-codex/'),
-   ('Curso Claude ê¢â â Codex','https://linnoff88-dev.github.io/
-   ('Guia do kit agente-claude-codex','https://linnoff88-dev.github.io/
+   ('Curso Claude ê¢â â Codex','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('Guia do kit agente-claude-codex','https://linnoff88-dev.github.io/arckhe-areas-eventos/
    ('Mapa do tema','https://ARCKHê AI/guias/claude-codex.html')],
   'claude-codex')
 
@@ -119,9 +119,9 @@ M('Codex + Claude: um faz, o outro confere',
   ('Comando: Codex revisa seu plano, sêÂ³ lendo',
    'codex exec --sandbox read-only -c model_reasoning_effort=medium \\\n  --output-last-message review.md \\\n  \'Leia plan-v1.md. Aponte falhas de correêÂ§êÂ£o e testes faltando, com evidêÂªncia, impacto e a menor correêÂ§êÂ£o. NêÂ£o altere arquivos.\'\n\n# Caminho inverso (Codex escreveu, Claude revisa):\nclaude -p --model opus --effort medium \\\n  \'Leia plan-v1.md e revise sêÂ³ lendo: falhas, suposiêÂ§êÂµes e testes faltando. NêÂ£o altere arquivos.\' > review-claude.md'),
   [('êÂrea Codex + Claude','https://eventos.ARCKHê.pro/codex-claude/'),
-   ('Guia do Use Both','https://linnoff88-dev.github.io/
+   ('Guia do Use Both','https://linnoff88-dev.github.io/arckhe-areas-eventos/
    ('claudex no GitHub','https://github.com/linnoff88-dev/claudex'),
-   ('Curso Claude ê¢â â Codex','https://linnoff88-dev.github.io/
+   ('Curso Claude ê¢â â Codex','https://linnoff88-dev.github.io/arckhe-areas-eventos/
   'codex-claude')
 
 FIGURES[(1,2)]=dict(kind='grid',caption='Os seis nêÂ­veis do Use Both, do debate de um plano atêÂ© a troca de sessêÂ£o; cada um traz o seu prêÂ³prio limite.',
@@ -182,9 +182,9 @@ M('OSWork: qual ediêÂ§êÂ£o êÂ© pra vocêÂª',
   ('Prompt: qual ediêÂ§êÂ£o do OSWork êÂ© pra mim',
    'Leia https://eventos.ARCKHê.pro/oswork/ e compare as cinco ediêÂ§êÂµes do OSWork (v2, v6.2, v6, v5 e Quick).\nMinha situaêÂ§êÂ£o: <sua experiêÂªncia com IA>, <jêÂ¡ usei ou nunca usei terminal>, <quanto tempo por semana tenho>, <o que quero construir>.\n1. Indique uma ediêÂ§êÂ£o e cite a frase da pêÂ¡gina que justifica a escolha.\n2. Diga quantas aulas ou mêÂ³dulos ela tem, segundo a pêÂ¡gina.\n3. Proponha a minha primeira tarefa pequena, seguindo a seêÂ§êÂ£o "Comece com uma tarefa pequena".\nUse sêÂ³ o que estêÂ¡ na pêÂ¡gina; se algo nêÂ£o estiver lêÂ¡, diga que nêÂ£o estêÂ¡.'),
   [('êÂrea OSWork','https://eventos.ARCKHê.pro/oswork/'),
-   ('OSWork v2','https://linnoff88-dev.github.io/
-   ('OSWork v6.2','https://linnoff88-dev.github.io/
-   ('VêÂ­deos do OSWork Quick','https://linnoff88-dev.github.io/
+   ('OSWork v2','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('OSWork v6.2','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('VêÂ­deos do OSWork Quick','https://linnoff88-dev.github.io/arckhe-areas-eventos/
   'oswork')
 
 FIGURES[(2,2)]=dict(kind='columns',caption='As cinco ediêÂ§êÂµes do OSWork: escolha pela sua experiêÂªncia e pelo tempo que vocêÂª tem.',

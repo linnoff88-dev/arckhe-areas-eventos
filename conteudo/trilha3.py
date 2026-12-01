@@ -54,7 +54,7 @@ M('RSI: a IA que ajuda a melhorar a IA',
      'Um analista experimenta a demonstraêÂ§êÂ£o do Copiloto e percebe que as respostas sêÂ£o programadas. Em vez de concluir que "a IA acertou tudo", registra que precisa da versêÂ£o local para testar de verdade.',
      'Escolha um dos trêÂªs materiais e escreva o que ele jêÂ¡ entrega e o que a pêÂ¡gina diz que ainda êÂ© plano ou exemplo programado.')],
   ('Prompt: meu primeiro teste de melhoria (RSI)',
-   'Leia https://eventos.ARCKHê.pro/rsi/ e o guia https://linnoff88-dev.github.io/
+   'Leia https://eventos.ARCKHê.pro/rsi/ e o guia https://linnoff88-dev.github.io/arckhe-areas-eventos/
    'Quero testar uma melhoria numa tarefa do meu trabalho, sem prometer mais do que consigo medir.\n'
    'Minha tarefa: <descreva a tarefa, ex.: extrair aêÂ§êÂµes de notas de reuniêÂ£o>.\n'
    'Minha instruêÂ§êÂ£o atual: <cole a instruêÂ§êÂ£o ou prompt que vocêÂª usa hoje>.\n'
@@ -64,9 +64,9 @@ M('RSI: a IA que ajuda a melhorar a IA',
    '4. Diga quem deve decidir a adoêÂ§êÂ£o e como voltar êÂ  versêÂ£o anterior.\n'
    'NêÂ£o invente resultados: deixe os campos de resultado em branco para eu preencher.'),
   [('êÂrea RSI êÂ· eventos.ARCKHê.pro','https://eventos.ARCKHê.pro/rsi/'),
-   ('Curso RSI v6.2','https://linnoff88-dev.github.io/
-   ('Guia RSI','https://linnoff88-dev.github.io/
-   ('Framework LOOP-R','https://linnoff88-dev.github.io/
+   ('Curso RSI v6.2','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('Guia RSI','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('Framework LOOP-R','https://linnoff88-dev.github.io/arckhe-areas-eventos/
   'rsi')
 
 FIGURES[(0,2)] = dict(kind='timeline',
@@ -109,13 +109,13 @@ M('JEV: decisêÂµes de IA na prêÂ¡tica',
      'O laboratêÂ³rio permite errar sem custo e sem risco: vocêÂª aprende a formular o contexto, as opêÂ§êÂµes e a polêÂ­tica antes de gastar crêÂ©dito ou tocar num sistema real.',
      'laboratêÂ³rio sem chave; respostas simuladas; 20 casos; contexto, perguntas, critêÂ©rios; servidor local em Python',
      'Um coordenador abre o caso "IntenêÂ§êÂµes simultêÂ¢neas" e vêÂª que uma conversa pode conter vendas e agendamento ao mesmo tempo. Ele percebe que a pergunta da sua empresa, com uma êÂºnica opêÂ§êÂ£o por mensagem, precisa mudar.',
-     'Abra https://linnoff88-dev.github.io/ escolha o caso mais prêÂ³ximo do seu trabalho e reescreva uma das perguntas dele com os seus critêÂ©rios.'),
+     'Abra https://linnoff88-dev.github.io/arckhe-areas-eventos/ escolha o caso mais prêÂ³ximo do seu trabalho e reescreva uma das perguntas dele com os seus critêÂ©rios.'),
    T('O curso: 3 trilhas, 36 aulas',
      'O curso "Jev na prêÂ¡tica" tem trêÂªs trilhas, 12 mêÂ³dulos e 36 aulas com teoria, exemplos, exercêÂ­cios e respostas. A trilha Entender cobre onde o Jev entra, os trêÂªs tipos de pergunta, confianêÂ§a e erro, e custo; Aplicar trata atendimento, documentos, modelos e agentes, e navegador; Construir e avaliar cobre integraêÂ§êÂ£o, mediêÂ§êÂ£o de qualidade, operaêÂ§êÂ£o e o projeto final. Os mêÂ³dulos 1 a 8 sêÂ£o conceituais; os mêÂ³dulos 9 a 12 usam JSON, terminal e Python, e a estimativa êÂ© de 18 horas. SêÂ£o 12 laboratêÂ³rios com dados fictêÂ­cios e gabaritos, e o projeto final pede concluir se hêÂ¡ evidêÂªncia para adotar, coletar mais dados ou nêÂ£o automatizar. O curso HTML v2 estêÂ¡ em portuguêÂªs, com progresso, dêÂºvidas e anotaêÂ§êÂµes.',
      'O curso leva de "entender a ideia" a "decidir a adoêÂ§êÂ£o" com rubrica. O projeto final aceita a resposta "nêÂ£o automatizar", o que treina julgamento em vez de entusiasmo.',
      'Entender; Aplicar; Construir e avaliar; 12 mêÂ³dulos; 36 aulas; 12 laboratêÂ³rios; projeto final; 18 horas',
      'Uma analista sem programaêÂ§êÂ£o faz os mêÂ³dulos 1 a 8 e resolve os laboratêÂ³rios de atendimento e evidêÂªncias. O colega que programa segue para os mêÂ³dulos 9 a 12 e monta a requisiêÂ§êÂ£o real.',
-     'Abra o curso em https://linnoff88-dev.github.io/ e escolha o mêÂ³dulo que corresponde êÂ  decisêÂ£o que vocêÂª listou.'),
+     'Abra o curso em https://linnoff88-dev.github.io/arckhe-areas-eventos/ e escolha o mêÂ³dulo que corresponde êÂ  decisêÂ£o que vocêÂª listou.'),
    T('17 pacotes e caminhos de uso',
      'Um pacote êÂ© um kit por êÂ¡rea com contexto, critêÂ©rios, requisiêÂ§êÂ£o, fixture (um exemplo pronto para teste) e instruêÂ§êÂµes. O acervo atual reêÂºne 17, de atendimento e vendas a comentêÂ¡rios do YouTube, reuniêÂµes, cortes e curadoria. Todos compartilham o executor e o nêÂºcleo Python: sem a opêÂ§êÂ£o --live o pacote usa a fixture simulada; com ela, faz uma consulta real, que requer chave no backend e pode consumir crêÂ©ditos. HêÂ¡ tambêÂ©m execuêÂ§êÂ£o em lotes com retomada, a skill jev-decidir para Codex e Claude Code e o jev-gw, um gateway com teto de gasto diêÂ¡rio, cache, registro de custo e falha conservadora que devolve revisêÂ£o humana. Os pacotes estêÂ£o no repositêÂ³rio; ainda nêÂ£o hêÂ¡ distribuiêÂ§êÂ£o PyPI, instalador universal ou conector pronto para n8n.',
      'O caminho êÂ© gradual: comeêÂ§ar offline, entender a saêÂ­da e sêÂ³ depois pagar por consultas reais. O gateway mostra como proteger quem chama o Jev quando algo falha.',
@@ -129,7 +129,7 @@ M('JEV: decisêÂµes de IA na prêÂ¡tica',
      'Um gestor lêÂª "dez consultas reais sem falhas" e quase aprova a adoêÂ§êÂ£o. Ao ler a seêÂ§êÂ£o inteira, vêÂª que o teste confirma que a integraêÂ§êÂ£o funciona, nêÂ£o que o Jev acerta com os dados da empresa, e pede um piloto com referêÂªncia humana.',
      'Para a sua decisêÂ£o, escreva uma linha em cada coluna: o que vocêÂª jêÂ¡ observou e o que falta medir antes de automatizar.')],
   ('Prompt: minha decisêÂ£o estruturada com JEV',
-   'Leia https://eventos.ARCKHê.pro/jev/ e o guia https://linnoff88-dev.github.io/
+   'Leia https://eventos.ARCKHê.pro/jev/ e o guia https://linnoff88-dev.github.io/arckhe-areas-eventos/
    'Quero transformar uma decisêÂ£o repetitiva do meu trabalho numa decisêÂ£o estruturada, sem prometer qualidade que eu nêÂ£o medi.\n'
    'Minha decisêÂ£o: <descreva, ex.: para qual equipe vai cada e-mail de cliente>.\n'
    'OpêÂ§êÂµes ou nêÂ­veis possêÂ­veis: <liste>.\n'
@@ -139,9 +139,9 @@ M('JEV: decisêÂµes de IA na prêÂ¡tica',
    '4. Indique qual dos 20 casos do laboratêÂ³rio e qual dos 17 pacotes da pêÂ¡gina mais se parecem com a minha decisêÂ£o.\n'
    '5. Monte a lista "jêÂ¡ observado x falta medir" para o meu caso. NêÂ£o trate simulaêÂ§êÂ£o como medida de qualidade.'),
   [('êÂrea JEV êÂ· eventos.ARCKHê.pro','https://eventos.ARCKHê.pro/jev/'),
-   ('LaboratêÂ³rio JEV','https://linnoff88-dev.github.io/
-   ('Curso JEV','https://linnoff88-dev.github.io/
-   ('Guia do jev-gw','https://linnoff88-dev.github.io/
+   ('LaboratêÂ³rio JEV','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('Curso JEV','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('Guia do jev-gw','https://linnoff88-dev.github.io/arckhe-areas-eventos/
   'jev')
 
 FIGURES[(1,2)] = dict(kind='columns',
@@ -202,7 +202,7 @@ M('WebMCP: seu site conversando com agentes',
      'Saber em qual fase cada camada êÂ© ensinada permite entrar na formaêÂ§êÂ£o pelo ponto do seu papel, em vez de comeêÂ§ar tudo do zero.',
      'visêÂ£o geral; Builder; Integrator; Agent Developer; Expert; quatro mêÂ³dulos de seis têÂ³picos; cursos ao lado',
      'Uma dona de loja virtual faz o diagnêÂ³stico e a visêÂ£o geral. O desenvolvedor da equipe comeêÂ§a pelo Builder para transformar a busca de produtos em ferramenta declarativa, e a parte de permissêÂµes fica para quando ele chegar ao Agent Developer.',
-     'Abra a visêÂ£o geral em https://linnoff88-dev.github.io/ e escolha a fase que corresponde ao seu papel.')],
+     'Abra a visêÂ£o geral em https://linnoff88-dev.github.io/arckhe-areas-eventos/ e escolha a fase que corresponde ao seu papel.')],
   ('Prompt: plano WebMCP para o meu site',
    'Leia https://eventos.ARCKHê.pro/webmcp/.\n'
    'Rodei o diagnêÂ³stico em https://webmcp.ARCKHê.pro/ para o meu site: <URL do seu site>.\n'
@@ -215,8 +215,8 @@ M('WebMCP: seu site conversando com agentes',
    'NêÂ£o prometa ranking, indexaêÂ§êÂ£o ou citaêÂ§êÂ£o por IA.'),
   [('êÂrea WebMCP êÂ· eventos.ARCKHê.pro','https://eventos.ARCKHê.pro/webmcp/'),
    ('WebMCP Readiness','https://webmcp.ARCKHê.pro/'),
-   ('FormaêÂ§êÂ£o WebMCP','https://linnoff88-dev.github.io/
-   ('WebMCP Builder','https://linnoff88-dev.github.io/
+   ('FormaêÂ§êÂ£o WebMCP','https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   ('WebMCP Builder','https://linnoff88-dev.github.io/arckhe-areas-eventos/
   'webmcp')
 
 FIGURES[(2,2)] = dict(kind='grid',

@@ -10,7 +10,7 @@ from conteudo.modulos import MODULES as PT_MODULES,TRACKS as PT_TRACKS,FIGURES a
 import i18n
 E=html.escape
 LANGS={'pt':('','pt-BR','PortuguêÂªs'),'en':('en/','en','English'),'es':('es/','es','EspaêÂ±ol')}
-BASE='https://linnoff88-dev.github.io/
+BASE='https://linnoff88-dev.github.io/arckhe-areas-eventos/
 VERSION=(ROOT/'VERSION').read_text().strip();LIDO='28/09/2026'
 COLORS=['#34d399','#60a5fa','#c084fc'];LIGHT=['#047857','#1d4ed8','#7e22ce'];MIN=20
 UI_USED={}
@@ -37,7 +37,7 @@ def build(lang):
   for i,label in enumerate(labels):
    x=20+(i%2)*235;y=25+(i//2)*90
    fs=14 if len(label)<=26 else 11
-   rows.append(f'<rect x="{x}" y="{y}" width="215" height="65" rx="10" fill="#152234" stroke="{color if i%2==0 else "#38bdf8"}"/><text x="{x+16}" y="{y+25}" fill="#cbd5e1" font-size="10" font-family="monospace">{i+1:02d} / {E(tag)}</text><text x="{x+16}" y="{y+47}" fill="#f1f5f9" font-size="{fs}" font-family="sans-serif">{E(label)}</text>')
+   rows.append(f'<rect x="{x}" y="{y}" width="215" height="65" rx="10" fill="#152234" stroke="{color if i%2==0 else "#697B93"}"/><text x="{x+16}" y="{y+25}" fill="#cbd5e1" font-size="10" font-family="monospace">{i+1:02d} / {E(tag)}</text><text x="{x+16}" y="{y+47}" fill="#f1f5f9" font-size="{fs}" font-family="sans-serif">{E(label)}</text>')
    if i+2<len(labels):rows.append(f'<path d="M{x+100} {y+65}v25" stroke="{color}" stroke-width="2"/>')
   h=((len(labels)+1)//2)*90
   return f'<svg class="w-full h-auto" viewBox="0 0 490 {50+h}" role="img" aria-label="{E(" ê¢â â ".join(labels))}"><path d="M10 10H480V{35+h}H10Z" fill="none" stroke="#334155" stroke-dasharray="3 7"/>{"".join(rows)}</svg>'
@@ -50,7 +50,7 @@ def build(lang):
   return out
 
  def figure(spec,color):
-  kind=spec['kind'];alt2='#38bdf8' if color!='#60a5fa' else '#34d399'
+  kind=spec['kind'];alt2='#697B93' if color!='#60a5fa' else '#34d399'
   items=spec['items']
   if kind=='grid':
    per=4;w=110;gap=10;rows=(len(items)+per-1)//per;h=44;svg=''
@@ -95,7 +95,7 @@ def build(lang):
    svg='<path d="M30 40h430" stroke="#475569" stroke-width="2"/>';n=len(items)
    for k,it in enumerate(items):
     t,sub=(it,None) if isinstance(it,str) else it;x=30+k*(430/max(n-1,1))
-    svg+=f'<circle cx="{x}" cy="40" r="9" fill="#152234" stroke="{color if k%2==0 else "#38bdf8"}" stroke-width="3"/>'
+    svg+=f'<circle cx="{x}" cy="40" r="9" fill="#152234" stroke="{color if k%2==0 else "#697B93"}" stroke-width="3"/>'
     anchor='start' if k==0 else ('end' if k==n-1 else 'middle')
     svg+=f'<text x="{x}" y="72" text-anchor="{anchor}" fill="#f1f5f9" font-size="{14 if n<5 else 12}" font-family="sans-serif">{E(t)}</text>'
     if sub:svg+=f'<text x="{x}" y="22" text-anchor="{anchor}" fill="#94a3b8" font-size="11" font-family="monospace">{E(sub)}</text>'
