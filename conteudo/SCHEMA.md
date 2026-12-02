@@ -1,12 +1,12 @@
-# Esquema do conteêÂºdo ê¢â¬â curso "êÂreas do ARCKHê Eventos" (ediêÂ§êÂ£o v2)
+# Esquema do conteêÂºdo ê¢â¬â curso "êÂreas do ARCKHÉ Eventos" (ediêÂ§êÂ£o v2)
 
-Curso rêÂ¡pido que explica **o que êÂ© cada uma das 9 êÂ¡reas de assunto** do eventos.ARCKHê.pro.
+Curso rêÂ¡pido que explica **o que êÂ© cada uma das 9 êÂ¡reas de assunto** do eventos.ARCKHÉ.pro.
 3 trilhas êâ 3 mêÂ³dulos; **1 mêÂ³dulo = 1 êÂ¡rea**; **6 têÂ³picos por mêÂ³dulo**. PT-BR.
 
 Cada trilha êÂ© um arquivo Python `conteudo/trilhaN.py` com exatamente este formato:
 
 ```python
-"""Trilha N ê¢â¬â <nome>. Fontes: ARCKHêeventos/<slug>/index.html + shared/acesso.json (lidas em 28/09/2026)."""
+"""Trilha N ê¢â¬â <nome>. Fontes: ARCKHÉeventos/<slug>/index.html + shared/acesso.json (lidas em 28/09/2026)."""
 MODULES=[]
 FIGURES={}
 def M(title,goal,lab,steps,check,answer,topics,snippet,sources,slug):
@@ -55,10 +55,10 @@ SugestêÂ£o de sequêÂªncia dos 6 têÂ³picos (adapte ao que a pê�
 
 ## Regras de conteêÂºdo (obrigatêÂ³rias)
 
-- **SêÂ³ fatos, frases, nêÂºmeros e nomes que estêÂ£o na pêÂ¡gina da êÂ¡rea** (`~/projetos/ARCKHêeventos/<slug>/index.html`, versêÂ£o PT na raiz da pasta) **e em `~/projetos/ARCKHêeventos/shared/acesso.json`** (bloco da rota `/<slug>/`). Se houver `<slug>/CONTEUDO.md`, pode usar. Nada inventado.
+- **SêÂ³ fatos, frases, nêÂºmeros e nomes que estêÂ£o na pêÂ¡gina da êÂ¡rea** (`~/projetos/ARCKHÉeventos/<slug>/index.html`, versêÂ£o PT na raiz da pasta) **e em `~/projetos/ARCKHÉeventos/shared/acesso.json`** (bloco da rota `/<slug>/`). Se houver `<slug>/CONTEUDO.md`, pode usar. Nada inventado.
 - **Sem data, preêÂ§o ou promessa que a pêÂ¡gina nêÂ£o tenha.** Claude ê¢â â Codex: o painel diz "Evento: data a anunciar" ê¢â¬â nêÂ£o citar data. IA Cultivada: hêÂ¡ um vêÂ­deo em produêÂ§êÂ£o, NêÆO publicado ê¢â¬â nêÂ£o citar vêÂ­deo. NêÂ£o citar vêÂ­deos do Explicavideos (nenhum foi produzido).
 - ConteêÂºdo de terceiros citado na pêÂ¡gina (ex.: vêÂ­deo externo): sêÂ³ referenciar, nêÂ£o reproduzir.
 - Tom: portuguêÂªs claro, frases curtas, sem jargêÂ£o êÂ³rfêÂ£o, sem "revolucionêÂ¡rio", sem emojis no texto.
-- `snippet` = exemplo **copia-e-cola real**: um prompt completo que o aluno cola no Claude/ChatGPT/Codex para aplicar a êÂ¡rea ao prêÂ³prio trabalho (ex.: "Leia https://eventos.ARCKHê.pro/<slug>/ e ... Minha situaêÂ§êÂ£o: <descreva seu processo>"), ou um comando real. O `lab.steps` deve dizer como verificar o resultado.
+- `snippet` = exemplo **copia-e-cola real**: um prompt completo que o aluno cola no Claude/ChatGPT/Codex para aplicar a êÂ¡rea ao prêÂ³prio trabalho (ex.: "Leia https://eventos.ARCKHÉ.pro/<slug>/ e ... Minha situaêÂ§êÂ£o: <descreva seu processo>"), ou um comando real. O `lab.steps` deve dizer como verificar o resultado.
 - Strings Python: use aspas simples e escape apêÂ³strofos; o arquivo precisa importar sem erro (`python3 -c "import conteudo.trilhaN"` na raiz do projeto).
 - Tamanho: cada mêÂ³dulo ê¢â°Ë 6 têÂ³picos êâ (what 5 frases + why 2-3 + keys + example + action). NêÂ£o encurte: o mêÂ³dulo final precisa ter densidade parecida com `~/projetos/oswork/conteudo/modulos.py` (veja 1-2 têÂ³picos lêÂ¡ como referêÂªncia de estilo).
