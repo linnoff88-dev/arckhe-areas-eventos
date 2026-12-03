@@ -1,6 +1,6 @@
 # Esquema do conteêÂºdo ê¢â¬â curso "êÂreas do ARCKHÉ Eventos" (ediêÂ§êÂ£o v2)
 
-Curso rêÂ¡pido que explica **o que êÂ© cada uma das 9 êÂ¡reas de assunto** do eventos.ARCKHÉ.pro.
+Curso rêÂ¡pido que explica **o que êÂ© cada uma das 9 êÂ¡reas de assunto** do eventos.ARCKHÉ AI.
 3 trilhas êâ 3 mêÂ³dulos; **1 mêÂ³dulo = 1 êÂ¡rea**; **6 têÂ³picos por mêÂ³dulo**. PT-BR.
 
 Cada trilha êÂ© um arquivo Python `conteudo/trilhaN.py` com exatamente este formato:
