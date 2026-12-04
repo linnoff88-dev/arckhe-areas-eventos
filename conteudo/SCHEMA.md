@@ -1,12 +1,12 @@
-# Esquema do conteêÂºdo ê¢â¬â curso "êÂreas do ARCKHÉ Eventos" (ediêÂ§êÂ£o v2)
+# Esquema do conteúdo — curso "Áreas do ARCKHÉ Eventos" (edição v2)
 
-Curso rêÂ¡pido que explica **o que êÂ© cada uma das 9 êÂ¡reas de assunto** do eventos.ARCKHÉ AI.
-3 trilhas êâ 3 mêÂ³dulos; **1 mêÂ³dulo = 1 êÂ¡rea**; **6 têÂ³picos por mêÂ³dulo**. PT-BR.
+Curso rápido que explica **o que é cada uma das 9 áreas de assunto** do eventos.ARCKHÉ AI.
+3 trilhas × 3 módulos; **1 módulo = 1 área**; **6 tópicos por módulo**. PT-BR.
 
-Cada trilha êÂ© um arquivo Python `conteudo/trilhaN.py` com exatamente este formato:
+Cada trilha é um arquivo Python `conteudo/trilhaN.py` com exatamente este formato:
 
 ```python
-"""Trilha N ê¢â¬â <nome>. Fontes: ARCKHÉeventos/<slug>/index.html + shared/acesso.json (lidas em 28/09/2026)."""
+"""Trilha N — <nome>. Fontes: ARCKHÉeventos/<slug>/index.html + shared/acesso.json (lidas em 28/09/2026)."""
 MODULES=[]
 FIGURES={}
 def M(title,goal,lab,steps,check,answer,topics,snippet,sources,slug):
@@ -15,50 +15,50 @@ def M(title,goal,lab,steps,check,answer,topics,snippet,sources,slug):
 def T(title,what,why,keys,example,action):
     return dict(title=title,what=what,why=why,keys=keys,example=example,action=action)
 
-M('<têÂ­tulo do mêÂ³dulo = nome da êÂ¡rea + gancho curto>',
-  '<goal: 1 frase ê¢â¬â o que o aluno sabe explicar ao final>',
-  '<lab: têÂ­tulo do laboratêÂ³rio final, ex.: "Sua ficha da êÂ¡rea">',
-  ['<passo 1>','<passo 2>','<passo 3>','<passo 4>'],     # 4 passos prêÂ¡ticos, verificêÂ¡veis
-  '<check: pergunta de revisêÂ£o>',
+M('<título do módulo = nome da área + gancho curto>',
+  '<goal: 1 frase — o que o aluno sabe explicar ao final>',
+  '<lab: título do laboratório final, ex.: "Sua ficha da área">',
+  ['<passo 1>','<passo 2>','<passo 3>','<passo 4>'],     # 4 passos práticos, verificáveis
+  '<check: pergunta de revisão>',
   '<answer: resposta comentada, 1-2 frases>',
-  [T(...), T(...), T(...), T(...), T(...), T(...)],      # EXATAMENTE 6 têÂ³picos
-  ('<têÂ­tulo do bloco copiêÂ¡vel>', '<texto do bloco: prompt pronto p/ Claude Code/ChatGPT ou comando; variêÂ¡veis como <isto vocêÂª troca>>'),
-  [('<rêÂ³tulo>','https://...'), ...],                     # 2-4 fontes: a pêÂ¡gina da êÂ¡rea + curso/projeto principal (URLs reais, da pêÂ¡gina ou do acesso.json)
+  [T(...), T(...), T(...), T(...), T(...), T(...)],      # EXATAMENTE 6 tópicos
+  ('<título do bloco copiável>', '<texto do bloco: prompt pronto p/ Claude Code/ChatGPT ou comando; variáveis como <isto você troca>>'),
+  [('<rótulo>','https://...'), ...],                     # 2-4 fontes: a página da área + curso/projeto principal (URLs reais, da página ou do acesso.json)
   '<slug>')                                              # ex.: 'gestao-ia'
 
-FIGURES[(<êÂ­ndice local do mêÂ³dulo 0..2>, <têÂ³pico 1..6>)] = dict(kind=..., caption='...', items=[...])
+FIGURES[(<índice local do módulo 0..2>, <tópico 1..6>)] = dict(kind=..., caption='...', items=[...])
 ```
 
-## Campos de cada têÂ³pico `T(title, what, why, keys, example, action)`
+## Campos de cada tópico `T(title, what, why, keys, example, action)`
 
-- `title`: curto (atêÂ© ~38 caracteres, cabe num cartêÂ£o SVG).
-- `what` (**O que êÂ©**): 4-6 frases, concretas. Define todo termo têÂ©cnico na 1êÂª vez ("Um agente êÂ©ê¢â¬Â¦").
+- `title`: curto (até ~38 caracteres, cabe num cartão SVG).
+- `what` (**O que é**): 4-6 frases, concretas. Define todo termo técnico na 1ª vez ("Um agente é…").
 - `why` (**Por que aprender**): 2-3 frases.
-- `keys` (**Conceitos-chave**): uma linha de termos separados por ";" ou frase curta. Vira o resumo do mêÂ³dulo.
-- `example` (**Na prêÂ¡tica**): 2-3 frases com uma situaêÂ§êÂ£o real de trabalho (fictêÂ­cia, sem nomes reais de clientes).
-- `action`: 1 frase imperativa, algo que o aluno faz agora (vira "Experimente agora" / "ê¢Åâ FaêÂ§a").
+- `keys` (**Conceitos-chave**): uma linha de termos separados por ";" ou frase curta. Vira o resumo do módulo.
+- `example` (**Na prática**): 2-3 frases com uma situação real de trabalho (fictícia, sem nomes reais de clientes).
+- `action`: 1 frase imperativa, algo que o aluno faz agora (vira "Experimente agora" / "✓ Faça").
 
-SugestêÂ£o de sequêÂªncia dos 6 têÂ³picos (adapte ao que a pêÂ¡gina tem):
-1. O que êÂ© a êÂ¡rea (a tese / o h1 da pêÂ¡gina) êÂ· 2. Para quem êÂ© e o problema que resolve êÂ· 3-4. Os blocos centrais da pêÂ¡gina (h2) êÂ·
-5. Por onde comeêÂ§ar (o "melhor primeiro passo" que a pêÂ¡gina traz) êÂ· 6. O que a êÂ¡rea reêÂºne (cursos/projetos do `acesso.json`) e onde ir.
+Sugestão de sequência dos 6 tópicos (adapte ao que a página tem):
+1. O que é a área (a tese / o h1 da página) · 2. Para quem é e o problema que resolve · 3-4. Os blocos centrais da página (h2) ·
+5. Por onde começar (o "melhor primeiro passo" que a página traz) · 6. O que a área reúne (cursos/projetos do `acesso.json`) e onde ir.
 
-## FIGURES (diagramas SVG gerados pelo build) ê¢â¬â 3 a 4 por mêÂ³dulo
+## FIGURES (diagramas SVG gerados pelo build) — 3 a 4 por módulo
 
-`kind` possêÂ­veis e formato de `items`:
-- `grid`: lista de strings curtas (atêÂ© 8; ê¢â°Â¤14 caracteres cada, cabem em caixa de 110px).
-- `columns`: lista de tuplas `(têÂ­tulo, subtêÂ­tulo)` (3-5 itens; têÂ­tulos ê¢â°Â¤16 car., subtêÂ­tulos ê¢â°Â¤22); opcional `base=['a','b']`.
-- `flow`: lista de strings ou tuplas (4-6 etapas; ê¢â°Â¤18 car.) ê¢â¬â setas entre etapas.
-- `stack`: lista de strings ou `(têÂ­tulo, nota)` (3-6 camadas, escada).
-- `tree`: lista de `(rêÂ³tulo, profundidade)` ê¢â¬â êÂ¡rvore de arquivos monoespaêÂ§ada.
-- `timeline`: lista de strings ou `(têÂ­tulo, sobre-têÂ­tulo)` (3-5 marcos; têÂ­tulos ê¢â°Â¤14 car.).
-`caption` = 1 frase que ENSINA (o que olhar e o que significa). TêÂ³picos diferentes por figura; nêÂ£o repita o têÂ³pico 1 (o hero jêÂ¡ resume os 6 têÂ­tulos).
+`kind` possíveis e formato de `items`:
+- `grid`: lista de strings curtas (até 8; ≤14 caracteres cada, cabem em caixa de 110px).
+- `columns`: lista de tuplas `(título, subtítulo)` (3-5 itens; títulos ≤16 car., subtítulos ≤22); opcional `base=['a','b']`.
+- `flow`: lista de strings ou tuplas (4-6 etapas; ≤18 car.) — setas entre etapas.
+- `stack`: lista de strings ou `(título, nota)` (3-6 camadas, escada).
+- `tree`: lista de `(rótulo, profundidade)` — árvore de arquivos monoespaçada.
+- `timeline`: lista de strings ou `(título, sobre-título)` (3-5 marcos; títulos ≤14 car.).
+`caption` = 1 frase que ENSINA (o que olhar e o que significa). Tópicos diferentes por figura; não repita o tópico 1 (o hero já resume os 6 títulos).
 
-## Regras de conteêÂºdo (obrigatêÂ³rias)
+## Regras de conteúdo (obrigatórias)
 
-- **SêÂ³ fatos, frases, nêÂºmeros e nomes que estêÂ£o na pêÂ¡gina da êÂ¡rea** (`~/projetos/ARCKHÉeventos/<slug>/index.html`, versêÂ£o PT na raiz da pasta) **e em `~/projetos/ARCKHÉeventos/shared/acesso.json`** (bloco da rota `/<slug>/`). Se houver `<slug>/CONTEUDO.md`, pode usar. Nada inventado.
-- **Sem data, preêÂ§o ou promessa que a pêÂ¡gina nêÂ£o tenha.** Claude ê¢â â Codex: o painel diz "Evento: data a anunciar" ê¢â¬â nêÂ£o citar data. IA Cultivada: hêÂ¡ um vêÂ­deo em produêÂ§êÂ£o, NêÆO publicado ê¢â¬â nêÂ£o citar vêÂ­deo. NêÂ£o citar vêÂ­deos do Explicavideos (nenhum foi produzido).
-- ConteêÂºdo de terceiros citado na pêÂ¡gina (ex.: vêÂ­deo externo): sêÂ³ referenciar, nêÂ£o reproduzir.
-- Tom: portuguêÂªs claro, frases curtas, sem jargêÂ£o êÂ³rfêÂ£o, sem "revolucionêÂ¡rio", sem emojis no texto.
-- `snippet` = exemplo **copia-e-cola real**: um prompt completo que o aluno cola no Claude/ChatGPT/Codex para aplicar a êÂ¡rea ao prêÂ³prio trabalho (ex.: "Leia https://eventos.ARCKHÉ.pro/<slug>/ e ... Minha situaêÂ§êÂ£o: <descreva seu processo>"), ou um comando real. O `lab.steps` deve dizer como verificar o resultado.
-- Strings Python: use aspas simples e escape apêÂ³strofos; o arquivo precisa importar sem erro (`python3 -c "import conteudo.trilhaN"` na raiz do projeto).
-- Tamanho: cada mêÂ³dulo ê¢â°Ë 6 têÂ³picos êâ (what 5 frases + why 2-3 + keys + example + action). NêÂ£o encurte: o mêÂ³dulo final precisa ter densidade parecida com `~/projetos/oswork/conteudo/modulos.py` (veja 1-2 têÂ³picos lêÂ¡ como referêÂªncia de estilo).
+- **Só fatos, frases, números e nomes que estão na página da área** (`~/projetos/ARCKHÉeventos/<slug>/index.html`, versão PT na raiz da pasta) **e em `~/projetos/ARCKHÉeventos/shared/acesso.json`** (bloco da rota `/<slug>/`). Se houver `<slug>/CONTEUDO.md`, pode usar. Nada inventado.
+- **Sem data, preço ou promessa que a página não tenha.** Claude → Codex: o painel diz "Evento: data a anunciar" — não citar data. IA Cultivada: há um vídeo em produção, NÃO publicado — não citar vídeo. Não citar vídeos do Explicavideos (nenhum foi produzido).
+- Conteúdo de terceiros citado na página (ex.: vídeo externo): só referenciar, não reproduzir.
+- Tom: português claro, frases curtas, sem jargão órfão, sem "revolucionário", sem emojis no texto.
+- `snippet` = exemplo **copia-e-cola real**: um prompt completo que o aluno cola no Claude/ChatGPT/Codex para aplicar a área ao próprio trabalho (ex.: "Leia https://eventos.ARCKHÉ.pro/<slug>/ e ... Minha situação: <descreva seu processo>"), ou um comando real. O `lab.steps` deve dizer como verificar o resultado.
+- Strings Python: use aspas simples e escape apóstrofos; o arquivo precisa importar sem erro (`python3 -c "import conteudo.trilhaN"` na raiz do projeto).
+- Tamanho: cada módulo ≈ 6 tópicos × (what 5 frases + why 2-3 + keys + example + action). Não encurte: o módulo final precisa ter densidade parecida com `~/projetos/oswork/conteudo/modulos.py` (veja 1-2 tópicos lá como referência de estilo).
