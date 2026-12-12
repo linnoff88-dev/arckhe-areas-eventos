@@ -1,4 +1,4 @@
-"""Trilha 2 — Ferramentas e ambiente de agentes. Fontes: ARCKHêeventos/claude-codex/index.html, ARCKHêeventos/codex-claude/index.html, ARCKHêeventos/oswork/index.html + oswork/CONTEUDO.md + shared/acesso.json (lidas em 28/09/2026)."""
+"""Trilha 2 — Ferramentas e ambiente de agentes. Fontes: ARCKHÉeventos/claude-codex/index.html, ARCKHÉeventos/codex-claude/index.html, ARCKHÉeventos/oswork/index.html + oswork/CONTEUDO.md + shared/acesso.json (lidas em 28/09/2026)."""
 MODULES=[]
 FIGURES={}
 def M(title,goal,lab,steps,check,answer,topics,snippet,sources,slug):
@@ -54,11 +54,11 @@ M('Claude → Codex: separe o cérebro do modelo',
      'Uma gestora de TI quer avaliar a troca de ferramenta sem risco. Ela clona o kit, roda o doctor.sh, lê a auditoria e só depois decide qual nível de migração vale a pena para o time.',
      'Abra o guia do kit agente-claude-codex e leia o que o doctor.sh verifica antes de rodar qualquer outro script.')],
   ('Prompt: auditoria somente leitura do seu projeto',
-   'MODE: audit\nLeia https://eventos.ARCKHê.pro/claude-codex/ para entender o método Auditar → Adaptar → Provar → Handoff.\nDepois, sem alterar nenhum arquivo, faça um inventário deste projeto: <caminho da pasta do seu projeto>.\n1. Liste instruções (CLAUDE.md, AGENTS.md), skills, comandos, hooks e MCP que você encontrar.\n2. Classifique cada skill como reutilizável, adaptador, nativo ou não resolvido.\n3. Separe o CLAUDE.md em linhas portáteis (vão para o AGENTS.md) e resíduo específico do Claude.\n4. Diga quais das cinco perguntas de continuidade (objetivo e critério de pronto, uma regra com arquivo de origem, última decisão, próxima ação, conflitos) os arquivos atuais já respondem.\nDevolva só o relatório e um plano. Não implemente nada.'),
-  [('Área Claude → Codex','https://eventos.ARCKHê.pro/claude-codex/'),
+   'MODE: audit\nLeia https://eventos.ARCKHÉ.pro/claude-codex/ para entender o método Auditar → Adaptar → Provar → Handoff.\nDepois, sem alterar nenhum arquivo, faça um inventário deste projeto: <caminho da pasta do seu projeto>.\n1. Liste instruções (CLAUDE.md, AGENTS.md), skills, comandos, hooks e MCP que você encontrar.\n2. Classifique cada skill como reutilizável, adaptador, nativo ou não resolvido.\n3. Separe o CLAUDE.md em linhas portáteis (vão para o AGENTS.md) e resíduo específico do Claude.\n4. Diga quais das cinco perguntas de continuidade (objetivo e critério de pronto, uma regra com arquivo de origem, última decisão, próxima ação, conflitos) os arquivos atuais já respondem.\nDevolva só o relatório e um plano. Não implemente nada.'),
+  [('Área Claude → Codex','https://eventos.ARCKHÉ.pro/claude-codex/'),
    ('Curso Claude → Codex','https://linnoff88-dev.github.io/arckhe-areas-eventos/
    ('Guia do kit agente-claude-codex','https://linnoff88-dev.github.io/arckhe-areas-eventos/
-   ('Mapa do tema','https://ARCKHê AI/guias/claude-codex.html')],
+   ('Mapa do tema','https://ARCKHÉ AI/guias/claude-codex.html')],
   'claude-codex')
 
 FIGURES[(0,2)]=dict(kind='columns',caption='As três mudanças da página: o problema só aparece na troca, o conhecimento pode servir a qualquer modelo e o controle volta para você.',
@@ -81,7 +81,7 @@ M('Codex + Claude: um faz, o outro confere',
   'Claude escreveu o plano e o próprio Claude, na mesma sessão, aprovou. Por que isso não basta?',
   'Porque o modelo que escreveu tende a aprovar o próprio plano, e duas IAs concordando não é prova independente. Quem decide são os testes e a sua aprovação.',
   [T('Um planeja, o outro critica',
-     'A área Codex + Claude tem como tese: "Um planeja, o outro critica. Use os dois juntos." A ideia é que Claude e Codex se completam quando cada um faz uma parte e o outro confere o artefato real, isto é, o arquivo, o diff ou a imagem de verdade. A regra que atravessa tudo: o segundo assistente recebe o mesmo briefing e o artefato real, nunca um resumo vago do que o primeiro fez. A página é o ponto de encontro do ARCKHê sobre as duas ferramentas e reúne os seis níveis do kit Use Both, a tabela de quem faz o quê e os cards de todos os cursos e projetos. Para migrar de um para o outro, o caminho continua sendo a área irmã Claude → Codex.',
+     'A área Codex + Claude tem como tese: "Um planeja, o outro critica. Use os dois juntos." A ideia é que Claude e Codex se completam quando cada um faz uma parte e o outro confere o artefato real, isto é, o arquivo, o diff ou a imagem de verdade. A regra que atravessa tudo: o segundo assistente recebe o mesmo briefing e o artefato real, nunca um resumo vago do que o primeiro fez. A página é o ponto de encontro do ARCKHÉ sobre as duas ferramentas e reúne os seis níveis do kit Use Both, a tabela de quem faz o quê e os cards de todos os cursos e projetos. Para migrar de um para o outro, o caminho continua sendo a área irmã Claude → Codex.',
      'É para quem já tem Claude Code e Codex e não quer escolher um só. Um segundo olhar, de outro modelo, pega falhas que o autor tende a deixar passar.',
      'um faz, o outro confere; artefato real; mesmo briefing; não é Claude ou Codex; área irmã Claude → Codex',
      'Uma desenvolvedora escreve o plano de uma feature com um assistente e entrega o mesmo arquivo ao outro, só para leitura. A crítica aponta um teste faltando antes de qualquer linha de código ser escrita.',
@@ -105,20 +105,20 @@ M('Codex + Claude: um faz, o outro confere',
      'Um líder técnico tem um plano de arquitetura grande e usa o claudex para o debate automático. No dia a dia, para revisar diffs e trocar de sessão, o time segue os níveis do Use Both.',
      'Compare na tabela claudex × Use Both a linha "Limite" e anote quantas rodadas cada um recomenda.'),
    T('Imagem com o Codex, peça a peça',
-     'A página traz um caso real: quem tem assinatura do Codex e usa o gerador de imagem dele, o image_gen, que no ARCKHê é chamado de "imagem 2.5". Hoje, no ARCKHê, o Claude Code chama codex exec em modo não interativo e pede ao image_gen um PNG numa pasta; se o Codex falhar ou não houver crédito, cai para o modelo local FLUX.2 klein. Cada geração consome crédito da assinatura, por isso roda só quando autorizada, e a imagem é conferida depois, porque o texto das bordas pode vir inventado. O kit propõe o nível 2 peça a peça: confirmar antes a ferramenta e a cobrança, nunca trocar sozinho para uma API paga, salvar o arquivo real no projeto e abrir no tamanho de uso. A diferença, nas palavras da página: o do ARCKHê é em lote e automático, com fallback local; o do kit é manual, com mais checagem de custo e de revisão.',
+     'A página traz um caso real: quem tem assinatura do Codex e usa o gerador de imagem dele, o image_gen, que no ARCKHÉ é chamado de "imagem 2.5". Hoje, no ARCKHÉ, o Claude Code chama codex exec em modo não interativo e pede ao image_gen um PNG numa pasta; se o Codex falhar ou não houver crédito, cai para o modelo local FLUX.2 klein. Cada geração consome crédito da assinatura, por isso roda só quando autorizada, e a imagem é conferida depois, porque o texto das bordas pode vir inventado. O kit propõe o nível 2 peça a peça: confirmar antes a ferramenta e a cobrança, nunca trocar sozinho para uma API paga, salvar o arquivo real no projeto e abrir no tamanho de uso. A diferença, nas palavras da página: o do ARCKHÉ é em lote e automático, com fallback local; o do kit é manual, com mais checagem de custo e de revisão.',
      'Imagem gerada tem custo e erros visíveis. As duas abordagens mostram como equilibrar automação com conferência antes de usar o arquivo.',
      'image_gen; codex exec; fallback FLUX.2 klein; checar antes, inspecionar depois; versões irmãs em vez de sobrescrever',
      'Um designer gera a capa de um material com o Codex. Antes de publicar, abre o arquivo no tamanho real, encontra uma palavra inventada na borda e salva a correção como versão irmã, sem apagar o original.',
      'Antes da próxima imagem que você gerar, anote qual ferramenta vai usar e como ela cobra.'),
    T('Primeiro passo e todos os projetos',
-     'A página resume o começo assim: "O melhor primeiro passo: um plano seu, revisado pelo outro." Escolha uma tarefa pequena, escreva o briefing e o critério de aceite, peça o plano a um e a crítica ao outro, sobre o mesmo arquivo, no máximo duas rodadas, e faça handoff antes de fechar a sessão. A área reúne seis cursos: Claude → Codex (PT, EN e ES), Codex Básico, Master Codex, iClaudeX, MakeClaudeX e DeepClaudeX. Também reúne kits e referências: agente-claude-codex, Use Both, claudex no GitHub, Codex Cheat Sheet e o Mapa do tema no ARCKHê AI. A página cita um vídeo externo de Mark Kashef, que o kit Use Both acompanha, como fonte de opiniões do autor, sem benchmark; o resumo dele fica no RESUMO-VIDEO.md do repositório do kit.',
+     'A página resume o começo assim: "O melhor primeiro passo: um plano seu, revisado pelo outro." Escolha uma tarefa pequena, escreva o briefing e o critério de aceite, peça o plano a um e a crítica ao outro, sobre o mesmo arquivo, no máximo duas rodadas, e faça handoff antes de fechar a sessão. A área reúne seis cursos: Claude → Codex (PT, EN e ES), Codex Básico, Master Codex, iClaudeX, MakeClaudeX e DeepClaudeX. Também reúne kits e referências: agente-claude-codex, Use Both, claudex no GitHub, Codex Cheat Sheet e o Mapa do tema no ARCKHÉ AI. A página cita um vídeo externo de Mark Kashef, que o kit Use Both acompanha, como fonte de opiniões do autor, sem benchmark; o resumo dele fica no RESUMO-VIDEO.md do repositório do kit.',
      'Um primeiro ciclo curto mostra na prática o valor do segundo olhar. Os cursos e kits deixam claro onde aprofundar cada etapa.',
      'um plano seu, revisado pelo outro; no máximo duas rodadas; Codex Básico; Master Codex; iClaudeX; MakeClaudeX; DeepClaudeX; Use Both; claudex; Codex Cheat Sheet',
      'Uma coordenadora pede ao Claude o plano de uma rotina de relatórios e ao Codex a crítica, só lendo. Na segunda rodada o plano fecha, e ela grava o handoff para retomar no dia seguinte.',
      'Abra o guia do Use Both e leia o nível 1 antes de rodar o seu primeiro plano revisado.')],
   ('Comando: Codex revisa seu plano, só lendo',
    'codex exec --sandbox read-only -c model_reasoning_effort=medium \\\n  --output-last-message review.md \\\n  \'Leia plan-v1.md. Aponte falhas de correção e testes faltando, com evidência, impacto e a menor correção. Não altere arquivos.\'\n\n# Caminho inverso (Codex escreveu, Claude revisa):\nclaude -p --model opus --effort medium \\\n  \'Leia plan-v1.md e revise só lendo: falhas, suposições e testes faltando. Não altere arquivos.\' > review-claude.md'),
-  [('Área Codex + Claude','https://eventos.ARCKHê.pro/codex-claude/'),
+  [('Área Codex + Claude','https://eventos.ARCKHÉ.pro/codex-claude/'),
    ('Guia do Use Both','https://linnoff88-dev.github.io/arckhe-areas-eventos/
    ('claudex no GitHub','https://github.com/linnoff88-dev/claudex'),
    ('Curso Claude → Codex','https://linnoff88-dev.github.io/arckhe-areas-eventos/
@@ -180,8 +180,8 @@ M('OSWork: qual edição é pra você',
      'Uma professora cria uma pasta de treino, adapta o contrato de tarefa para montar uma lista de exercícios e guarda o resultado com uma dúvida anotada para a aula seguinte.',
      'Crie hoje uma pasta de treino e escreva nela o contrato da sua primeira tarefa pequena.')],
   ('Prompt: qual edição do OSWork é pra mim',
-   'Leia https://eventos.ARCKHê.pro/oswork/ e compare as cinco edições do OSWork (v2, v6.2, v6, v5 e Quick).\nMinha situação: <sua experiência com IA>, <já usei ou nunca usei terminal>, <quanto tempo por semana tenho>, <o que quero construir>.\n1. Indique uma edição e cite a frase da página que justifica a escolha.\n2. Diga quantas aulas ou módulos ela tem, segundo a página.\n3. Proponha a minha primeira tarefa pequena, seguindo a seção "Comece com uma tarefa pequena".\nUse só o que está na página; se algo não estiver lá, diga que não está.'),
-  [('Área OSWork','https://eventos.ARCKHê.pro/oswork/'),
+   'Leia https://eventos.ARCKHÉ.pro/oswork/ e compare as cinco edições do OSWork (v2, v6.2, v6, v5 e Quick).\nMinha situação: <sua experiência com IA>, <já usei ou nunca usei terminal>, <quanto tempo por semana tenho>, <o que quero construir>.\n1. Indique uma edição e cite a frase da página que justifica a escolha.\n2. Diga quantas aulas ou módulos ela tem, segundo a página.\n3. Proponha a minha primeira tarefa pequena, seguindo a seção "Comece com uma tarefa pequena".\nUse só o que está na página; se algo não estiver lá, diga que não está.'),
+  [('Área OSWork','https://eventos.ARCKHÉ.pro/oswork/'),
    ('OSWork v2','https://linnoff88-dev.github.io/arckhe-areas-eventos/
    ('OSWork v6.2','https://linnoff88-dev.github.io/arckhe-areas-eventos/
    ('Vídeos do OSWork Quick','https://linnoff88-dev.github.io/arckhe-areas-eventos/

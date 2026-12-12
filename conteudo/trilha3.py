@@ -1,4 +1,4 @@
-"""Trilha 3 — Melhorar, decidir e abrir para agentes. Fontes: ARCKHêeventos/{rsi,jev,webmcp}/index.html + shared/acesso.json + rsi/CONTEUDO.md + jev/CONTEUDO.md (lidas em 28/09/2026)."""
+"""Trilha 3 — Melhorar, decidir e abrir para agentes. Fontes: ARCKHÉeventos/{rsi,jev,webmcp}/index.html + shared/acesso.json + rsi/CONTEUDO.md + jev/CONTEUDO.md (lidas em 28/09/2026)."""
 MODULES=[]
 FIGURES={}
 def M(title,goal,lab,steps,check,answer,topics,snippet,sources,slug):
@@ -54,7 +54,7 @@ M('RSI: a IA que ajuda a melhorar a IA',
      'Um analista experimenta a demonstração do Copiloto e percebe que as respostas são programadas. Em vez de concluir que "a IA acertou tudo", registra que precisa da versão local para testar de verdade.',
      'Escolha um dos três materiais e escreva o que ele já entrega e o que a página diz que ainda é plano ou exemplo programado.')],
   ('Prompt: meu primeiro teste de melhoria (RSI)',
-   'Leia https://eventos.ARCKHê.pro/rsi/ e o guia https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   'Leia https://eventos.ARCKHÉ.pro/rsi/ e o guia https://linnoff88-dev.github.io/arckhe-areas-eventos/
    'Quero testar uma melhoria numa tarefa do meu trabalho, sem prometer mais do que consigo medir.\n'
    'Minha tarefa: <descreva a tarefa, ex.: extrair ações de notas de reunião>.\n'
    'Minha instrução atual: <cole a instrução ou prompt que você usa hoje>.\n'
@@ -63,7 +63,7 @@ M('RSI: a IA que ajuda a melhorar a IA',
    '3. Proponha UMA única mudança na instrução e a tabela para comparar as duas versões (erros, custo, esforço de revisão).\n'
    '4. Diga quem deve decidir a adoção e como voltar à versão anterior.\n'
    'Não invente resultados: deixe os campos de resultado em branco para eu preencher.'),
-  [('Área RSI · eventos.ARCKHê.pro','https://eventos.ARCKHê.pro/rsi/'),
+  [('Área RSI · eventos.ARCKHÉ.pro','https://eventos.ARCKHÉ.pro/rsi/'),
    ('Curso RSI v6.2','https://linnoff88-dev.github.io/arckhe-areas-eventos/
    ('Guia RSI','https://linnoff88-dev.github.io/arckhe-areas-eventos/
    ('Framework LOOP-R','https://linnoff88-dev.github.io/arckhe-areas-eventos/
@@ -93,7 +93,7 @@ M('JEV: decisões de IA na prática',
   'O laboratório público mostrou respostas corretas em todos os casos que você abriu. Isso mede a qualidade do Jev?',
   'Não. Os 20 casos públicos e o replay são autorais e simulados; servem para estudar formulação, políticas e erros. Qualidade em português e calibração ainda precisam de dados independentes e referência humana.',
   [T('O que é o JEV',
-     'Jev é o modelo de decisões estruturadas da TypeSafe. Uma decisão estruturada é uma pergunta fechada, com contexto e critérios, cuja resposta é uma escolha, uma probabilidade ou um nível, e não um texto livre. O Jev Decision Lab é o projeto educacional do ARCKHê para formular perguntas, comparar respostas e entender quando uma decisão precisa de revisão. O modelo recebe contexto e critérios; o seu sistema continua responsável pelas ações. O laboratório separa essa escolha da geração de texto e da execução de ferramentas.',
+     'Jev é o modelo de decisões estruturadas da TypeSafe. Uma decisão estruturada é uma pergunta fechada, com contexto e critérios, cuja resposta é uma escolha, uma probabilidade ou um nível, e não um texto livre. O Jev Decision Lab é o projeto educacional do ARCKHÉ para formular perguntas, comparar respostas e entender quando uma decisão precisa de revisão. O modelo recebe contexto e critérios; o seu sistema continua responsável pelas ações. O laboratório separa essa escolha da geração de texto e da execução de ferramentas.',
      'Muitas tarefas de IA no trabalho não pedem um texto, pedem uma decisão: para qual fila vai este chamado, este trecho sustenta a afirmação. Separar decidir, gerar e executar deixa claro quem responde por cada parte e facilita medir o acerto.',
      'modelo de decisões estruturadas; TypeSafe; Jev Decision Lab; contexto e critérios; o sistema responde pelas ações',
      'Uma equipe de suporte quer que a IA encaminhe chamados. Em vez de pedir um parágrafo, ela usa o Jev para escolher a fila entre opções fixas; o sistema da empresa é quem move o chamado, e casos duvidosos vão para uma pessoa.',
@@ -129,7 +129,7 @@ M('JEV: decisões de IA na prática',
      'Um gestor lê "dez consultas reais sem falhas" e quase aprova a adoção. Ao ler a seção inteira, vê que o teste confirma que a integração funciona, não que o Jev acerta com os dados da empresa, e pede um piloto com referência humana.',
      'Para a sua decisão, escreva uma linha em cada coluna: o que você já observou e o que falta medir antes de automatizar.')],
   ('Prompt: minha decisão estruturada com JEV',
-   'Leia https://eventos.ARCKHê.pro/jev/ e o guia https://linnoff88-dev.github.io/arckhe-areas-eventos/
+   'Leia https://eventos.ARCKHÉ.pro/jev/ e o guia https://linnoff88-dev.github.io/arckhe-areas-eventos/
    'Quero transformar uma decisão repetitiva do meu trabalho numa decisão estruturada, sem prometer qualidade que eu não medi.\n'
    'Minha decisão: <descreva, ex.: para qual equipe vai cada e-mail de cliente>.\n'
    'Opções ou níveis possíveis: <liste>.\n'
@@ -138,7 +138,7 @@ M('JEV: decisões de IA na prática',
    '3. Proponha a política: quando seguir a sugestão, quando se abster e quando mandar para revisão humana.\n'
    '4. Indique qual dos 20 casos do laboratório e qual dos 17 pacotes da página mais se parecem com a minha decisão.\n'
    '5. Monte a lista "já observado x falta medir" para o meu caso. Não trate simulação como medida de qualidade.'),
-  [('Área JEV · eventos.ARCKHê.pro','https://eventos.ARCKHê.pro/jev/'),
+  [('Área JEV · eventos.ARCKHÉ.pro','https://eventos.ARCKHÉ.pro/jev/'),
    ('Laboratório JEV','https://linnoff88-dev.github.io/arckhe-areas-eventos/
    ('Curso JEV','https://linnoff88-dev.github.io/arckhe-areas-eventos/
    ('Guia do jev-gw','https://linnoff88-dev.github.io/arckhe-areas-eventos/
@@ -161,7 +161,7 @@ FIGURES[(1,6)] = dict(kind='columns',
 M('WebMCP: seu site conversando com agentes',
   'Explicar o que muda quando agentes visitam sites, o que é WebMCP e qual é o primeiro passo concreto: diagnosticar o próprio site e corrigir o básico.',
   'O diagnóstico do seu site',
-  ['Rode o WebMCP Readiness em webmcp.ARCKHê.pro com a URL do seu site e anote a nota geral e as quatro notas (WebMCP, SEO, GEO, AEO).',
+  ['Rode o WebMCP Readiness em webmcp.ARCKHÉ.pro com a URL do seu site e anote a nota geral e as quatro notas (WebMCP, SEO, GEO, AEO).',
    'Liste os bloqueadores que aparecem primeiro no plano de correção e confira se robots.txt, sitemap.xml e llms.txt existem no seu domínio.',
    'Corrija um item das seis dicas da página, como title, description ou JSON-LD, sem mexer em nada perigoso.',
    'Rode o scan de novo e compare as notas com a linha de base; registre o que subiu e o que ainda depende de revisão humana.'],
@@ -180,11 +180,11 @@ M('WebMCP: seu site conversando com agentes',
      'Uma escola percebe que alunos perguntam a um assistente "qual curso de agentes começa este mês" em vez de buscar no site. A resposta depende do que o modelo consegue extrair das páginas dela, e o SEO clássico sozinho não resolve.',
      'Escreva quais das três mudanças do lado de quem publica o seu site ainda não atende.'),
    T('Diagnóstico gratuito: Readiness',
-     'O WebMCP Readiness, em webmcp.ARCKHê.pro, abre a URL num navegador descartável, reúne sinais observáveis e transforma o scan num plano de correção. É um scanner passivo: consulta robots.txt, sitemap.xml e llms.txt e não executa nenhuma ferramenta do site. Você recebe nota geral e quatro notas independentes, WebMCP, SEO, GEO e AEO, com evidências, alertas, bloqueadores, até 12 correções priorizadas e os cursos indicados para cada lacuna, num relatório em JSON. O scan aprofunda só a URL informada; o sitemap é inventariado, mas suas páginas não são rastreadas. Os scanners avançados por fase aparecem no relatório como planejados, não como prontos.',
+     'O WebMCP Readiness, em webmcp.ARCKHÉ.pro, abre a URL num navegador descartável, reúne sinais observáveis e transforma o scan num plano de correção. É um scanner passivo: consulta robots.txt, sitemap.xml e llms.txt e não executa nenhuma ferramenta do site. Você recebe nota geral e quatro notas independentes, WebMCP, SEO, GEO e AEO, com evidências, alertas, bloqueadores, até 12 correções priorizadas e os cursos indicados para cada lacuna, num relatório em JSON. O scan aprofunda só a URL informada; o sitemap é inventariado, mas suas páginas não são rastreadas. Os scanners avançados por fase aparecem no relatório como planejados, não como prontos.',
      'Começar pelo diagnóstico mostra onde o seu site está antes de estudar. E a página deixa claro o limite: indexação, ranking ou citação por IA, o scanner não promete nada disso.',
      'scanner passivo; navegador descartável; nota geral + quatro notas; até 12 correções; relatório JSON; o que exige revisão humana',
      'Uma agência roda o scan na página de contato de um cliente e recebe o bloqueador "sem llms.txt" no topo do plano. Ela corrige, roda de novo e usa as duas notas para mostrar o avanço, sem prometer ranking.',
-     'Rode o scan em https://webmcp.ARCKHê.pro/ com a página principal do seu site e salve o relatório JSON como linha de base.'),
+     'Rode o scan em https://webmcp.ARCKHÉ.pro/ com a página principal do seu site e salve o relatório JSON como linha de base.'),
    T('Oito camadas de um site pronto',
      'A página organiza a arquitetura em oito camadas, na ordem em que a formação constrói. As quatro primeiras são o site se descrevendo: descoberta (o agente acha o site?), ferramentas (o que o site sabe fazer?), contrato (como se chama e o que volta?) e estado e erros (e quando dá errado?). As quatro últimas são o site se protegendo: controle (quem confirma?), permissões (quem pode chamar?), backend e MCP (onde mora a verdade?) e evals e observabilidade (está funcionando mesmo?). A regra que atravessa todas: a LLM escolhe a ferramenta; o site decide se ela pode rodar. O diagnóstico já mede a camada 1 inteira e os sinais observáveis das camadas 2 e 5.',
      'As camadas mostram que expor uma ferramenta é só o começo. Sem confirmação, permissões e autorização no backend, um agente pode acionar algo que não deveria.',
@@ -198,14 +198,14 @@ M('WebMCP: seu site conversando com agentes',
      'Um consultor autônomo publica o llms.txt, acrescenta data de atualização e autoria nos artigos e cria uma seção de perguntas frequentes com respostas curtas. Na semana seguinte, as notas de GEO e AEO do scan sobem, sem nenhuma linha de JavaScript nova.',
      'Faça hoje a dica 2: confira se seu domínio responde em /robots.txt, /sitemap.xml e /llms.txt e anote o que falta.'),
    T('A formação e onde continuar',
-     'A Formação WebMCP tem uma visão geral e quatro fases, todas abertas e em português: Builder (construir), Integrator (integrar), Agent Developer (orquestrar) e Expert (operar). Cada fase tem quatro módulos de seis tópicos e usa JavaScript; quem não programa começa pela visão geral e pelo diagnóstico e leva as fases para o time. As camadas 1 e 2 são ensinadas no Builder, 3 e 4 no Integrator, 5 e 6 no Agent Developer, e 7 e 8 no Expert. Ao lado, a página indica o AIV 2026 para AEO e GEO, o curso de Computer Use com o GPT-6 Astra e o Super-Agentes, além de projetos como o Kit do Arquiteto de Agentes, o ARCKHêCCBOT e o os-agentes. O convite final é direto: o melhor primeiro módulo é o seu próprio site.',
+     'A Formação WebMCP tem uma visão geral e quatro fases, todas abertas e em português: Builder (construir), Integrator (integrar), Agent Developer (orquestrar) e Expert (operar). Cada fase tem quatro módulos de seis tópicos e usa JavaScript; quem não programa começa pela visão geral e pelo diagnóstico e leva as fases para o time. As camadas 1 e 2 são ensinadas no Builder, 3 e 4 no Integrator, 5 e 6 no Agent Developer, e 7 e 8 no Expert. Ao lado, a página indica o AIV 2026 para AEO e GEO, o curso de Computer Use com o GPT-6 Astra e o Super-Agentes, além de projetos como o Kit do Arquiteto de Agentes, o ARCKHÉCCBOT e o os-agentes. O convite final é direto: o melhor primeiro módulo é o seu próprio site.',
      'Saber em qual fase cada camada é ensinada permite entrar na formação pelo ponto do seu papel, em vez de começar tudo do zero.',
      'visão geral; Builder; Integrator; Agent Developer; Expert; quatro módulos de seis tópicos; cursos ao lado',
      'Uma dona de loja virtual faz o diagnóstico e a visão geral. O desenvolvedor da equipe começa pelo Builder para transformar a busca de produtos em ferramenta declarativa, e a parte de permissões fica para quando ele chegar ao Agent Developer.',
      'Abra a visão geral em https://linnoff88-dev.github.io/arckhe-areas-eventos/ e escolha a fase que corresponde ao seu papel.')],
   ('Prompt: plano WebMCP para o meu site',
-   'Leia https://eventos.ARCKHê.pro/webmcp/.\n'
-   'Rodei o diagnóstico em https://webmcp.ARCKHê.pro/ para o meu site: <URL do seu site>.\n'
+   'Leia https://eventos.ARCKHÉ.pro/webmcp/.\n'
+   'Rodei o diagnóstico em https://webmcp.ARCKHÉ.pro/ para o meu site: <URL do seu site>.\n'
    'Resultado do scan (cole o JSON ou as notas e bloqueadores): <cole aqui>.\n'
    '1. Explique cada bloqueador em linguagem simples e diga a qual das oito camadas ele pertence.\n'
    '2. Monte a lista desta semana usando as seis correções da página, na ordem certa para o meu caso.\n'
@@ -213,8 +213,8 @@ M('WebMCP: seu site conversando com agentes',
    '4. Separe o que o scanner consegue provar do que exige revisão humana (autorização no backend, idempotência, descrição x efeito real).\n'
    '5. Indique a fase da Formação WebMCP por onde eu ou meu time devemos começar.\n'
    'Não prometa ranking, indexação ou citação por IA.'),
-  [('Área WebMCP · eventos.ARCKHê.pro','https://eventos.ARCKHê.pro/webmcp/'),
-   ('WebMCP Readiness','https://webmcp.ARCKHê.pro/'),
+  [('Área WebMCP · eventos.ARCKHÉ.pro','https://eventos.ARCKHÉ.pro/webmcp/'),
+   ('WebMCP Readiness','https://webmcp.ARCKHÉ.pro/'),
    ('Formação WebMCP','https://linnoff88-dev.github.io/arckhe-areas-eventos/
    ('WebMCP Builder','https://linnoff88-dev.github.io/arckhe-areas-eventos/
   'webmcp')
